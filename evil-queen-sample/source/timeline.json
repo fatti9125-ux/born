@@ -1,0 +1,224 @@
+[
+{
+"k": "s1",
+"file": "00_s1.wav",
+"start": 0.4,
+"end": 4.25,
+"subs": [],
+"text": "If you were born as the Evil Queen, you'd eat what you think is a little girl."
+},
+{
+"k": "s2",
+"file": "01_s2.wav",
+"start": 4.85,
+"end": 7.73,
+"subs": [],
+"text": "Then cross seven mountains to kill her yourself."
+},
+{
+"k": "s2b",
+"file": "02_s2b.wav",
+"start": 8.08,
+"end": 9.01,
+"subs": [],
+"text": "Three times."
+},
+{
+"k": "s3",
+"file": "03_s3.wav",
+"start": 9.71,
+"end": 12.85,
+"subs": [],
+"text": "Then you'd dance at her wedding, in shoes made of red-hot iron."
+},
+{
+"k": "s4",
+"file": "04_s4.wav",
+"start": 13.75,
+"end": 15.07,
+"subs": [],
+"text": "And the one who sends you there?"
+},
+{
+"k": "s5",
+"file": "05_s5.wav",
+"start": 15.57,
+"end": 17.72,
+"subs": [
+17.07
+],
+"text": "It never lies to you. Not once."
+},
+{
+"k": "s6",
+"file": "06_s6.wav",
+"start": 18.62,
+"end": 19.78,
+"subs": [],
+"text": "But that comes later."
+},
+{
+"k": "s7",
+"file": "07_s7.wav",
+"start": 20.58,
+"end": 22.0,
+"subs": [],
+"text": "Today, you're a baby."
+},
+{
+"k": "s7b",
+"file": "08_s7b.wav",
+"start": 22.4,
+"end": 23.18,
+"subs": [],
+"text": "No crown."
+},
+{
+"k": "s7c",
+"file": "09_s7c.wav",
+"start": 23.53,
+"end": 24.38,
+"subs": [],
+"text": "No castle."
+},
+{
+"k": "s7d",
+"file": "10_s7d.wav",
+"start": 24.73,
+"end": 25.38,
+"subs": [],
+"text": "No teeth."
+},
+{
+"k": "s8",
+"file": "11_s8.wav",
+"start": 29.18,
+"end": 33.51,
+"subs": [
+30.71
+],
+"text": "Here's the strange part. The Brothers Grimm wrote down every terrible thing you did."
+},
+{
+"k": "s8b",
+"file": "12_s8b.wav",
+"start": 34.01,
+"end": 38.53,
+"subs": [
+36.08,
+36.98,
+38.09
+],
+"text": "They never wrote down where you came from. No name. No parents. Nothing."
+},
+{
+"k": "s9",
+"file": "13_s9.wav",
+"start": 39.23,
+"end": 43.69,
+"subs": [
+40.81,
+42.12
+],
+"text": "So your childhood? We imagined it. Everything after that is in the book."
+},
+{
+"k": "s10",
+"file": "14_s10.wav",
+"start": 44.49,
+"end": 46.32,
+"subs": [],
+"text": "You grow up in a cold stone house."
+},
+{
+"k": "s10b",
+"file": "15_s10b.wav",
+"start": 46.72,
+"end": 49.67,
+"subs": [
+48.75
+],
+"text": "Your mother has one plan for you. Marry a king."
+},
+{
+"k": "s11",
+"file": "16_s11.wav",
+"start": 50.47,
+"end": 54.97,
+"subs": [
+52.97
+],
+"text": "Every morning, she laces up your dress. She pulls until you can't breathe."
+},
+{
+"k": "s11b",
+"file": "17_s11b.wav",
+"start": 55.47,
+"end": 57.24,
+"subs": [],
+"text": "\"Stand still,\" she says."
+},
+{
+"k": "s12",
+"file": "18_s12.wav",
+"start": 58.04,
+"end": 63.57,
+"subs": [
+60.23,
+61.84
+],
+"text": "Every night, she combs your hair. A hundred strokes. If you cry, she starts again."
+},
+{
+"k": "s13",
+"file": "19_s13.wav",
+"start": 64.37,
+"end": 67.65,
+"subs": [
+65.77,
+66.85
+],
+"text": "You learn to dance. When your feet hurt, you keep going."
+},
+{
+"k": "s14",
+"file": "20_s14.wav",
+"start": 68.45,
+"end": 71.89,
+"subs": [
+69.42,
+70.72
+],
+"text": "And if you're good? You get an apple. She cuts it in half."
+},
+{
+"k": "s14b",
+"file": "21_s14b.wav",
+"start": 72.39,
+"end": 75.04,
+"subs": [
+74.3
+],
+"text": "She eats the white side. You get the red."
+},
+{
+"k": "s15",
+"file": "22_s15.wav",
+"start": 75.84,
+"end": 79.26,
+"subs": [
+76.89,
+77.79,
+78.6
+],
+"text": "The laces. The comb. The apple. The dancing."
+},
+{
+"k": "s15b",
+"file": "23_s15b.wav",
+"start": 79.86,
+"end": 81.01,
+"subs": [],
+"text": "Remember all four."
+}
+]

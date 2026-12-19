@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fell;src:url(node_modules/@fontsource/im-fell-english/files/im-fell-english-latin-400-normal.woff2)}
+@font-face{font-family:Fell;font-style:italic;src:url(node_modules/@fontsource/im-fell-english/files/im-fell-english-latin-400-italic.woff2)}
+@font-face{font-family:FellSC;src:url(node_modules/@fontsource/im-fell-english-sc/files/im-fell-english-sc-latin-400-normal.woff2)}
+@font-face{font-family:Corm;font-weight:600;src:url(node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-normal.woff2)}
+html,body{margin:0;background:#000;overflow:hidden}
+#wrap{position:relative;width:1280px;height:720px;overflow:hidden;background:#000}
+canvas#gl{position:absolute;left:0;top:0}
+.ov{position:absolute;opacity:0;pointer-events:none}
+#fade{left:0;top:0;width:1280px;height:720px;background:#000}
+#vign{left:0;top:0;width:1280px;height:720px;opacity:1;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+#grain{left:0;top:0;width:1280px;height:720px;opacity:.06;mix-blend-mode:overlay}
+.card{z-index:5;left:0;top:0;width:1280px;height:720px;background:#070504;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.over{font-family:Corm;font-weight:600;letter-spacing:.55em;color:#c9a86a;font-size:22px;margin-bottom:18px;padding-left:.55em}
+.title{font-family:Fell;color:#f3e6cc;font-size:78px;text-shadow:0 0 24px rgba(255,200,140,.25)}
+.thread{margin-top:22px}
+.tag{left:34px;bottom:36px;font-family:Corm;font-weight:600;font-size:17px;letter-spacing:.18em;color:#efe0c0;background:rgba(15,10,8,.72);border:1.5px solid #b08a4a;border-radius:8px;padding:7px 14px 6px}
+.tag b{color:#c0392b;font-weight:600;margin-right:8px}
+.quote{left:0;width:1280px;bottom:70px;text-align:center;font-family:Fell;font-style:italic;font-size:40px;color:#f6ead2;text-shadow:0 2px 10px #000,0 0 3px #000}
+.label{white-space:nowrap;font-family:FellSC;font-size:28px;color:#fbf1dc;text-shadow:0 0 4px #000,0 2px 6px #000;letter-spacing:.06em}
+.place{left:0;width:1280px;bottom:60px;text-align:center;font-family:Corm;font-weight:600;font-size:22px;letter-spacing:.6em;color:#efe2c4;text-shadow:0 2px 8px #000}
+#counter{right:46px;top:36px;font-family:Fell;font-size:64px;color:#f3e6cc;text-shadow:0 2px 10px #000;text-align:right;line-height:1}
+#counter small{display:block;font-family:Corm;font-size:16px;letter-spacing:.4em;color:#c9a86a}
+#big{left:0;width:1280px;top:80px;text-align:center;font-family:Fell;font-size:64px;color:#f6ead2;text-shadow:0 3px 16px #000}
+#sample{right:24px;bottom:18px;font-family:Corm;font-weight:600;font-size:14px;letter-spacing:.35em;color:rgba(240,225,195,.55)}
+svg.ov{left:0;top:0}
+</style></head>
+<body><div id="wrap">
+<canvas id="gl" width="1280" height="720"></canvas>
+<div id="vign" class="ov"></div>
+<canvas id="grain" class="ov" width="640" height="360"></canvas>
+<svg id="arrows" class="ov" width="1280" height="720" style="opacity:1"></svg>
+<div id="tally" class="ov" style="left:0;top:0;width:1280px;height:720px"></div>
+<div id="lab1" class="ov label"></div>
+<div id="lab2" class="ov label"></div>
+<div id="lab3" class="ov label"></div>
+<div id="lab4" class="ov label"></div>
+<div id="tagA" class="ov tag"><b>◆</b>KINDER- UND HAUSMÄRCHEN · 1812</div>
+<div id="tagB" class="ov tag"><b>◆</b>IMAGINED FOR THIS EPISODE</div>
+<div id="tagC" class="ov tag"><b>◆</b>FROM HERE ON: THE GRIMM TEXT</div>
+<div id="place" class="ov place">A COLD STONE HOUSE</div>
+<div id="quote" class="ov quote">“Stand still.”</div>
+<div id="counter" class="ov"><small>STROKES</small><span id="cnum">1</span></div>
+<div id="big" class="ov">Remember all four.</div>
+<div id="sample" class="ov" style="opacity:1">SAMPLE</div>
+<div id="card1" class="ov card"><div class="over">PROLOGUE</div><div class="title">The Good Girl</div><svg class="thread" width="300" height="20"><path d="M10 10 C 80 2, 120 18, 150 10 S 230 2, 290 10" stroke="#b3261e" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+<div id="card2" class="ov card"><div class="over">CHAPTER I</div><div class="title">The Second Wife</div><svg class="thread" width="300" height="20"><path d="M10 10 C 80 2, 120 18, 150 10 S 230 2, 290 10" stroke="#b3261e" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+<div id="card3" class="ov card"><div class="over">SAMPLE · EPISODE 1</div><div class="title" style="font-size:58px;text-align:center;line-height:1.15">What If You Were Born<br>as the Evil Queen?</div><svg class="thread" width="300" height="20"><path d="M10 10 C 80 2, 120 18, 150 10 S 230 2, 290 10" stroke="#b3261e" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div style="font-family:Fell;font-style:italic;color:#bfae8e;font-size:24px;margin-top:20px">The story continues in Chapter I.</div></div>
+<div id="fade" class="ov"></div>
+</div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module" src="main.js"></script>
+</body></html>
