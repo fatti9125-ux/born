@@ -1,0 +1,114 @@
+[
+ {
+  "n": "dev_calm",
+  "w": 640,
+  "h": 640,
+  "p": "2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. Front view medium close-up portrait of a tired 45 year old Indian railway gatekeeper, lean long face, short salt-and-pepper wavy hair, thick grey-streaked beard without styling, deep-set worried eyes looking at camera, raised inner eyebrows, mouth closed, wearing an old faded olive-green wool sweater vest over a cream collared shirt and a mustard yellow muffler around the neck. Plain flat grey background, dim cool night light.",
+  "seed": 7,
+  "s": 6
+ },
+ {
+  "n": "ext",
+  "seed": 3,
+  "p": "2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, rust, dirt, muted blue-black night palette, no people, no text, no letters. Wide shot of a lonely Indian railway level crossing at night in thick fog: a long red and white striped barrier gate lowered horizontally across a wet dirt road, railway tracks, a small old brick gatekeeper cabin on the left with one warm glowing yellow window, a signal post with one red lamp, bare trees, moonlit mist.",
+  "w": 1088,
+  "h": 464,
+  "s": 5
+ },
+ {
+  "n": "wom_calm",
+  "w": 640,
+  "h": 640,
+  "seed": 11,
+  "p": "2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. Front view medium close-up portrait of a 30 year old Indian village woman, round soft face, small nose ring, no bindi, damp black hair parted in the middle with loose wet strands, a deep crimson red woollen shawl draped over her head and shoulders, plain dark indigo blouse, pleading sad dark eyes looking at camera, raised inner eyebrows, mouth closed. Plain flat grey background, dim cold moonlight.",
+  "s": 6
+ },
+ {
+  "n": "dev_phone",
+  "w": 768,
+  "h": 576,
+  "seed": 5,
+  "s": 6,
+  "p": "2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. Three-quarter view medium shot of a tired 45 year old Indian railway gatekeeper, lean long face, short salt-and-pepper wavy hair, thick grey-streaked beard without styling, frightened wide eyes glancing sideways, raised inner eyebrows, mouth closed, holding an old black rotary telephone handset to his ear with one hand, wearing an old faded olive-green wool sweater vest over a cream collared shirt and a mustard yellow muffler around the neck. Plain flat grey background, dim cool night light."
+ },
+ {
+  "n": "cabin",
+  "seed": 4,
+  "p": "2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, rust, dirt, muted blue-black night palette, no people, no text, no letters. Interior of a small old railway gatekeeper cabin at night, peeling teal plaster walls, a wooden table on the right with a glowing kerosene lantern giving warm light, a barred wooden window showing blue fog, hanging keys, dark shadows, empty.",
+  "w": 1088,
+  "h": 464,
+  "s": 5
+ },
+ {
+  "n": "dev_scared",
+  "w": 640,
+  "h": 640,
+  "seed": 7,
+  "p": "2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. Front view medium close-up portrait of a tired 45 year old Indian railway gatekeeper, lean long face, short salt-and-pepper wavy hair, thick grey-streaked beard without styling, terrified wide open eyes with small pupils looking at camera, raised eyebrows, sweat on forehead, mouth slightly open, wearing an old faded olive-green wool sweater vest over a cream collared shirt and a mustard yellow muffler around the neck. Plain flat grey background, dim cool night light.",
+  "s": 6
+ },
+ {
+  "n": "wom_ghost",
+  "w": 640,
+  "h": 640,
+  "seed": 11,
+  "p": "2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. Front view medium close-up portrait of a 30 year old Indian village woman, round soft face, small nose ring, no bindi, damp black hair parted in the middle with loose wet strands, a deep crimson red woollen shawl draped over her head and shoulders, plain dark indigo blouse, ghost with completely blank white eyes without pupils, dark smudged eye sockets, pale blue-grey skin, eerie gentle closed-mouth smile. Plain flat grey background, dim cold moonlight.",
+  "s": 6
+ },
+ {
+  "n": "back",
+  "w": 640,
+  "h": 640,
+  "s": 6,
+  "seed": 21,
+  "p": "2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. Full body view from behind of three people walking away side by side holding hands, all seen from the back, faces not visible: on the left a man with short salt-and-pepper wavy hair, olive-green sweater vest over cream shirt, mustard muffler, dark trousers; in the middle a small little girl with two black braids and a pale yellow frock; on the right a woman with a deep crimson red shawl draped over her head and shoulders and a dark indigo long skirt. Entire figures from head to feet visible, small in frame. Plain flat light grey background."
+ },
+ {
+  "n": "window",
+  "seed": 6,
+  "p": "2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, rust, dirt, muted blue-black night palette, no people, no text, no letters. Close view from inside a dark room of an old wooden window with vertical iron bars and dirty glass, bright pale blue moonlit fog outside, everything around the window in black shadow, empty.",
+  "w": 1088,
+  "h": 464,
+  "s": 5
+ },
+ {
+  "n": "frame",
+  "seed": 9,
+  "p": "2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, rust, dirt, muted blue-black night palette, no people, no text, no letters. Close-up of an old dark wooden picture frame with empty plain grey paper inside, hanging on a cracked dark plaster wall, a dried orange marigold flower garland draped around the frame, warm dim torch light.",
+  "w": 1088,
+  "h": 464,
+  "s": 5
+ },
+ {
+  "n": "board",
+  "seed": 8,
+  "p": "2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, rust, dirt, muted blue-black night palette, no people, no text, no letters. Close-up of a completely blank old rectangular cream painted wooden notice board with a rusty frame hanging on a cracked dark teal plaster wall, warm lantern light from the right, long shadows, empty blank surface.",
+  "w": 1088,
+  "h": 464,
+  "s": 5
+ },
+ {
+  "n": "tracks",
+  "seed": 12,
+  "p": "2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, rust, dirt, muted blue-black night palette, no people, no text, no letters. Low angle view along empty railway tracks at night going straight into thick pale blue fog, wet gravel, dark leafless trees on both sides, moonlight.",
+  "w": 1088,
+  "h": 464,
+  "s": 5
+ },
+ {
+  "n": "wire2",
+  "w": 1088,
+  "h": 464,
+  "s": 6,
+  "seed": 33,
+  "p": "2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, rust, dirt, muted blue-black night palette, no people, no text. Extreme close-up on a dusty wooden table: a black rubber telephone cable that has been cut in two, a clear empty gap between the two severed cable ends, a small tuft of thin fine copper wire strands sticking straight out of each round black cable end. An old black rotary telephone out of focus in the dark background. Dim warm lantern light from the right, cobwebs."
+ },
+ {
+  "n": "dev_ghost",
+  "w": 640,
+  "h": 640,
+  "seed": 7,
+  "p": "2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. Front view medium close-up portrait of a tired 45 year old Indian railway gatekeeper, lean long face, short salt-and-pepper wavy hair, thick grey-streaked beard without styling, dead ghost with completely blank white eyes without pupils, dark smudged eye sockets, pale ash grey skin covered in fine dry cracks, mouth closed, wearing an old faded olive-green wool sweater vest over a cream collared shirt and a mustard yellow muffler around the neck. Plain flat grey background, dim cool night light.",
+  "s": 6
+ }
+]
