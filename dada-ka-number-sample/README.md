@@ -1,28 +1,27 @@
-# दादा का नंबर (Dada Ka Number): 2-minute film, parts 1 and 2
+# दादा का नंबर (Dada Ka Number): 2-minute film, parts 1 and 2, version 2
 
 `dada-ka-number.mp4`: 1920×1080, 30 fps, about 2:05. It uses the supplied voiceover from 0:00 to 2:01, with every word unchanged, and ends on the cliffhanger "वह किसी और को दे दिया जाता है".
 
-**Pauses changed for tension:** +1.5 s where the phone rings and is picked up, +0.8 s before "नहीं". Six short pauses were trimmed by about 0.2 s each.
-
-| Film time | Shots |
-|---|---|
-| 0:00 | Clock reaching nine; Dadi dials; "दादा" on the screen; the garlanded photo, whose eyes move |
-| 0:11 | Dadi listens to the recording; talks to Dada on the bed; puts the phone down and sleeps |
-| 0:25 | The boy lies awake; that night the phone rings; a hand picks it up in the dark |
-| 0:35 | "सुनो जी?"; the hooded stranger breathes; "खाना खाया तुमने?"; "नहीं" |
-| 0:44 | Flashback: Dada's bad knees, the long hallway, four rings; Dadi counts on her fingers; "हाँ, बोलो" |
-| 1:04 | The empty chair; the charging phone; four rings inside the wardrobe; the night they stop |
-| 1:27 | Dadi asks; Papa lies; the hospital bill; the recharge struck off the list |
-| 1:53 | The dead phone; a stranger's hand and a SIM card; one ring; click; title |
+## What changed from version 1
+- **Real motion.** The character shots are no longer still pictures being moved. An open video model draws every in-between, so legs step, arms lift, cloth swings and mouths open.
+- **One Dadi, one Dada.** Each has one master drawing (`art/M_dadi.png`, `art/M_dada.png`) and their scenes were redrawn from it. The portrait on the wall is the same Dada.
+- **Buttons are pressed.** In the keypad close-ups the finger travels to each key, the key sinks and lights, the digit appears and the beep lands on that frame.
+- **The ring.** The phone is low in Dadi's hands while it rings. She flinches, the call is answered, and only then does she lift it to her ear.
+- **The stranger is never shown.** "दूसरी तरफ कोई साँस ले रहा था" is Dadi's face in the dark and the sound of breathing. The ending shows only a hand and a SIM card.
 
 ## How it was made
-- **Pictures:** drawn by an open AI image model (Z-Image-Turbo, Apache 2.0) from `source/picture-prompts.json`. Second poses were made by redrawing only part of a picture, so the character stays the same.
-- **Animation:** `source/rig2.py` bends each cut-out like a puppet: head turn and tilt, gaze, brows, jaw, breathing, hands, cloth, and a walk with legs and cane. `source/shots2.py` holds the 35 shots. Mouth shapes are chosen from the loudness and brightness of the voice and held 3 frames.
-- **Sound and music:** generated in code (`source/audio2.py`) and mixed to about −14 LUFS: clock, keypad, ring, breathing, heartbeat, music box, drones, hits, market, pen, SIM click.
-- **Fonts:** Rozha One and Kalam (open licence).
+| Step | Tool | Licence |
+|---|---|---|
+| Character scenes from the master drawings | FLUX.2-klein-4B | Apache 2.0 |
+| Object shots kept from version 1 (clock, wardrobe, notebook, counting hand) | Z-Image-Turbo | Apache 2.0 |
+| Motion, 24 drawings a second | [Wan2.2-TI2V-5B-Turbo](https://github.com/quanhaol/Wan2.2-TI2V-5B-Turbo), based on [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Apache 2.0 |
+| Frame decoding | [taehv](https://github.com/madebyollin/taehv) | MIT |
+| Enlarging to 1920 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (animevideov3) | BSD-3 |
+| Key presses, screens, titles, sound effects, music | code in `source/` | |
+| Fonts | Rozha One, Kalam | open licence |
 
-The scripts need the model files and the voiceover, which are not stored here. Check each model's licence before commercial release. YouTube may ask you to disclose AI-made pictures.
+`source/m1.py` is the action list: start picture, end picture, length and action for each clip. `source/shots3.py`, `shots2b.py` and `phonecu.py` are the shots, and `audio3.py` is the soundtrack. The scripts need the model files and the voiceover, which are not stored here. Check each model's licence before commercial release. YouTube may ask you to disclose AI-made pictures.
 
 ## Known limits
-- The amounts on the bill and in the notebook are invented.
-- Dadi's spectacles, hair and phone differ slightly between some pictures.
+- The amounts in the notebook are invented, and the small print on the hospital bill is not real text.
+- Fine details such as fingers and teeth can shimmer for a few frames inside moving shots.

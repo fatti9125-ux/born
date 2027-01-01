@@ -1,8 +1,0 @@
-ST="2D animated horror series still, graphic novel style. Bold thick black ink outlines, flat cel shading with one hard-edged shadow tone, subtle paper grain. "
-BG="2D animated horror series background painting, graphic novel style, bold black ink outlines, detailed painted textures, muted night palette, no people, no text, no letters. "
-PL=" Plain flat grey background, dim cool night light."
-DADI="a thin 70 year old Indian grandmother, gentle deeply wrinkled face, silver-white hair parted in the middle and tied in a low bun, round thin gold-rimmed spectacles, small gold ear studs, bare forehead, plain off-white cotton saree with a dull maroon border over a pale sage-green short-sleeved blouse"
-DADA="a 75 year old Indian grandfather, bald on top with short white hair at the sides, large bushy white moustache, bushy white eyebrows, kind wrinkled eyes, cream kurta under a dark brown sleeveless woollen vest"
-PAPA="a 42 year old Indian man, tired face with dark circles, side-parted black hair greying at the temples, light stubble, no moustache, steel-blue checked shirt with rolled sleeves"
-MAN="a thin 25 year old man in a dark hooded sweatshirt with the hood up, his eyes and upper face completely hidden in black shadow"
-PH="an old small black keypad button mobile phone"
